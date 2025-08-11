@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Web Program</title>
+</head>
+<body>
+
+<h2>Say Hello</h2>
+
+<input type="text" id="name" placeholder="Enter your name">
+<button onclick="sayHello()">Submit</button>
+
+<p id="output"></p>
+
+<script>
+function sayHello() {
+  let name = document.getElementById("name").value;
+  document.getElementById("output").innerText = "Hello, " + name + "!";
+}
+</script>
+
+</body>
+</html>
